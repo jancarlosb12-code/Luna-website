@@ -47,11 +47,11 @@ Other pages
 ### Stack
 | Piece | Choice | Why |
 |---|---|---|
-| Front end / interface | | |
-| Back end / automation logic | | |
-| Data | | |
-| Outside services / APIs | | |
-| Hosting / where it runs | | |
+| Front end / interface | Javascript/Html/Css | Ease of use |
+| Back end / automation logic | None for MVP | Home and about page are static |
+| Data | Static in HTML | Page contains fixed info |
+| Outside services / APIs | None for MVP | Site does not require external services |
+| Hosting / where it runs | Github Pages | simple hosting for static website |
 
 ## 7. Solution Brief (for your partner)
 
