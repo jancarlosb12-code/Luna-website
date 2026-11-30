@@ -71,14 +71,13 @@ What it won't do (yet): Provide a link for where to purchase book (not yet)
 ---
 ## 9. Partner Feedback
 
-Date and format: in person
+Date and format: in person, November 28, 2026
 
-- "Quote 1"
-- "Quote 2"
+- "It's just good to have a website for my book."
 
-**What worked:**
-**What didn't / was confusing:**
-**What they'd want next:**
+What worked: Website format, book information
+What didn't / was confusing: Choosing style for website, organization
+What they'd want next: Adding more pages like an author's page and where to get the book
 
 ## 12. What We Learned
 
