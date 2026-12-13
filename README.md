@@ -7,7 +7,7 @@ Partner's role: author
 Team: Jancarlos Blanco 
 Course: CMP 464/343 Product 2 
 Last updated: November 27, 2026
-Live demo: [deployment URL, video link, or "see Demo section"]
+Live demo: https://jancarlosb12-code.github.io/Luna-website/
 
 ## 1. About the Partner
 What do they do, who are their customers, and what are they trying to grow or improve?
@@ -66,10 +66,7 @@ What you'll need to do: Nothing, it just exists as a website with information
 What it won't do (yet): Provide a link for where to purchase book (not yet)
 
 
-## 8. Demo
-*Screenshots, a GIF, a video (under 2 min), or a live link. For automations, show the whole flow from trigger to result.*
----
-## 9. Partner Feedback
+## 8. Partner Feedback
 
 Date and format: in person, November 28, 2026
 
@@ -79,6 +76,6 @@ What worked: Website format, book information
 What didn't / was confusing: Choosing style for website, organization
 What they'd want next: Adding more pages like an author's page and where to get the book
 
-## 12. What We Learned
+## 9. What We Learned
 
-*What you didn't know at first, how you figured it out (which tools, tutorials and AI), where the AI got it wrong, and what you'd do differently.*
+Website formatting and styling as well as how to create multiple pages on one website.
