@@ -12,10 +12,10 @@ const pages = {
         <a class="button" href="#/about">Discover the book</a>
       </div>
 
-      <div class="book-cover" role="img" aria-label="Placeholder for the book cover">
+      <div class="book-cover" role="img" aria-label="Placeholder for the Luna book cover">
         <div class="cover-inner">
-          <span class="cover-kicker">[SERIES OR CATEGORY]</span>
-          <strong>[BOOK<br />TITLE]</strong>
+          <span class="cover-kicker">Children's book</span>
+          <strong>Luna</strong>
           <span class="cover-art" aria-hidden="true">[ILLUSTRA&hyphen;TION]</span>
           <span class="cover-author">by [AUTHOR NAME]</span>
         </div>
@@ -38,8 +38,8 @@ const pages = {
     </section>
 
     <section class="about-grid">
-      <div class="cover-small" role="img" aria-label="Placeholder for the book cover">
-        <span>[BOOK<br />COVER]</span>
+      <div class="cover-small" role="img" aria-label="Placeholder for the Luna book cover">
+        <span>Luna</span>
       </div>
 
       <div class="book-details">
@@ -47,6 +47,10 @@ const pages = {
         <p>[Describe the story, its themes, and who it is for.]</p>
 
         <dl>
+          <div>
+            <dt>Genre</dt>
+            <dd>Children's book</dd>
+          </div>
           <div>
             <dt>Author</dt>
             <dd>[AUTHOR NAME]</dd>
@@ -75,7 +79,7 @@ function getRoute() {
 function render() {
   const page = getRoute();
   app.innerHTML = pages[page];
-  document.title = page === 'about' ? 'About | [BOOK TITLE]' : '[BOOK TITLE]';
+  document.title = page === 'about' ? 'About Luna' : 'Luna';
 
   document.querySelectorAll('[data-nav]').forEach((link) => {
     const active = link.dataset.nav === page;
