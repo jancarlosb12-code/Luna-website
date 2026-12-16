@@ -22,8 +22,6 @@ Conversation #1 · 11/14/2026 · in person · with author
 - What they've tried / wish existed: They wish there was any easy way to create a website or promote their book for someone who doesn’t know much about technology
 - Best quote: “What I’m looking for is a way to give my book an online presence since that’s the main way to promote these days.”
 
-### Conversation #2 · [date] · …
-
 ## 3. Problem Statement
 When the partner tries to promote their book they have to make time in the limited free time they have to do it in person. This costs them time because they don’t have a good way to spread information on their book online. This will be solved when they have a place online that explains what their book is about.
 
