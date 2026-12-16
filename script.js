@@ -7,7 +7,7 @@ const pages = {
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">A children's book</p>
-        <h1>[BOOK TITLE]</h1>
+        <h1>Luna</h1>
         <p class="tagline">[SHORT BOOK DESCRIPTION]</p>
         <a class="button" href="#/about">Discover the book</a>
       </div>
@@ -33,7 +33,7 @@ const pages = {
   about: `
     <section class="about-hero">
       <p class="eyebrow">About the book</p>
-      <h1>[BOOK TITLE]</h1>
+      <h1>Luna</h1>
       <p class="about-lead">[A detailed introduction to the book.]</p>
     </section>
 
